@@ -10,4 +10,4 @@ Finish base design for front end aspect of the application such as Home, Login, 
 * Design Member Management page: Ongoing - Expected to be completed on August 9, 2022
 
 ## Next Milestone plan
-Working on the backend aspect of the application such as authentication and connect to the MSSQL database
+Working on the backend aspect of the application such as authentication and create MSSQL database.
