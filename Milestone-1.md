@@ -7,7 +7,7 @@ Finish base design for front end aspect of the application such as Home, Login, 
 * Design Sign Up page: Completed
 * Design Admin Login page: Completed
 * Design User Profile page: Completed
-* Design Member Management page: Ongoing - Expected to be completed on August 9, 2022
+* Design Member Management page: Completed
 
 ## Next Milestone plan
 Working on the backend aspect of the application such as authentication and create MSSQL database.
